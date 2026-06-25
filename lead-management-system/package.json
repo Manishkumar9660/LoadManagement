@@ -1,0 +1,18 @@
+{
+  "name": "leadflow-automated-lead-management",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated lead capture, personalized email, and engagement tracking dashboard.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  }
+}

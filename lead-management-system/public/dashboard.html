@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeadFlow Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="dashboard-body">
+  <aside class="sidebar">
+    <a class="brand light" href="/"><span class="brand-mark">L</span>LeadFlow</a>
+    <div class="side-label">Workspace</div>
+    <a class="side-link active" href="/dashboard.html"><span>⌁</span>Overview</a>
+    <a class="side-link" href="#leads"><span>◎</span>Leads</a>
+    <a class="side-link" href="/"><span>＋</span>Capture form</a>
+    <div class="side-bottom"><div class="user-avatar">AD</div><div><strong>Admin</strong><small>Workspace owner</small></div></div>
+  </aside>
+  <main class="dashboard-main">
+    <header class="dash-header"><div><p>Lead intelligence</p><h1>Good morning.</h1></div><div class="live"><i></i> Live data</div></header>
+    <section class="metric-grid">
+      <article><span>Total leads</span><strong id="metric-total">—</strong><small>All captured inquiries</small></article>
+      <article><span>Emails sent</span><strong id="metric-emailed">—</strong><small>Automated follow-ups</small></article>
+      <article><span>Email opened</span><strong id="metric-opened">—</strong><small id="open-detail">Unique leads</small></article>
+      <article><span>Link clicked</span><strong id="metric-clicked">—</strong><small id="click-detail">High-intent leads</small></article>
+      <article class="accent-metric"><span>Conversion</span><strong id="metric-conversion">—</strong><small>Lead to customer</small></article>
+    </section>
+    <section class="dashboard-panel" id="leads">
+      <div class="panel-head"><div><p>Pipeline</p><h2>Recent leads</h2></div><div class="filters"><input id="search" type="search" placeholder="Search leads..."><button id="refresh" title="Refresh">↻</button></div></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Lead</th><th>Interest</th><th>Email</th><th>Engagement</th><th>Status</th><th>Received</th></tr></thead>
+          <tbody id="lead-rows"><tr><td colspan="6" class="empty">Loading your pipeline…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="/dashboard.js"></script>
+</body>
+</html>
